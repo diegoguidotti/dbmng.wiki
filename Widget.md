@@ -1,4 +1,3 @@
-
 Available widget:
 * **input**: simple input html element; default widget; can be used for numeric or text element;
 * **textarea**: textarea html element; can be used for long text fields
@@ -10,3 +9,4 @@ We are planning to implement the following widget:
 * **html**: wyswyg html editor
 * **file**: file uploader
 * **select_multi**: selector allowing user to have multiple selections (storing the ressults in an int[] or varchar[] field) 
+* **geo_point**, **geo_line**, **geo_polygon**: adding a geometry field using leaflets
