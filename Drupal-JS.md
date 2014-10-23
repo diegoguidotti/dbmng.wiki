@@ -3,4 +3,6 @@ To install the JS version on Drupal:
 
 from withing drupal use
 
-`$html.= dbmng_crud_js( $id_table, array('inline'=>1, 'auto_edit'=>1) );`
+``` php
+$html.= dbmng_crud_js( $id_table, array('inline'=>1, 'auto_edit'=>1) );
+```
