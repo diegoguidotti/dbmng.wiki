@@ -7,10 +7,10 @@ Available widget (in php):
 * **checkbox**: a checkbox for true/false fields; it can be sued for int fields storing 1 as true and 0 ad false
 * **date** **datetime** and **time**: manage date field (check datetime)
 * **file**: file uploader
-* **picture**: picture uploader (included resizing)
+* **picture**: picture uploader (included resizing). some variables in aParam allows to define if the thumbnails will be generated
 * **html**: wyswyg html editor
 * **select_nm**: select multiple values
-* **multiselect**: hyerarchical select values
+* **multiselect**: hyerarchical select values:  in the fields 'voc_val' elements will be defined the key and the value of the select element; it can be used for numeric or text fields
 
 Some fields require custom parameters to be added in the dbmng_field.param column in json format.
 
