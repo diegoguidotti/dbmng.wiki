@@ -11,6 +11,7 @@ Available widget (in php):
 * **select**: select html element, in the fields 'voc_val' elements will be defined the key and the value of the select element; it can be used for numeric or text fields
 * **select_nm**: select multiple values. in the fields 'voc_val' elements will be defined the key and the value of the select element; it can be used for numeric or text fields
 * **multiselect**: hyerarchical select values:  in the fields 'voc_val' elements will be defined the key and the value of the select element; it can be used for numeric or text fields
+* **geo**: Geographical point (saved by default as geojson text in the field). At the moment there are no custom parameters available.
 
 Some fields require custom parameters to be added in the dbmng_field.param column in json format.
 
